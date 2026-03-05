@@ -1,0 +1,174 @@
+1	Acetylcysteine 200 mg kapsul
+2	Acyclovir 5% krim
+3	Allopurinol 100 mg
+4	Allopurinol 300 mg
+5	Amlodipin Besilate 5 mg
+6	Amlodipin tablet 10 mg
+7	Amoxsan 500 mg
+8	Antivertigo (MERTIGO)
+9	Arcoxia 60 mg
+10	Ardium 1000 mg
+11	Ascardia 80 mg
+12	Atofar 20 mg
+13	Atorvastatin 10 mg
+14	Atorvastatin 20 mg
+15	Becom Zet
+16	Benoson M
+17	Bephanten Ointment 10 gram
+18	"Betadin Gargle dan Mountwash 190 mL"
+19	Betadin solution 15 mL
+20	Betametason 5 gr
+21	Bioplacenton
+22	Bisolvon Extra Sirup 60 mL
+23	Bisolvon Solution 50 mL
+24	Mucohexin 8 mg tablet
+25	Bisoprolol Fumarate 5 mg
+26	Bodrex Migra
+27	Boraginol S oint
+28	Curvit Syrup 60 mL
+29	Buscopan Plus
+30	Candesartan 16 mg
+31	Candesartan 8 mg
+32	Cataflam 50 mg
+33	Cataflam Fast powder 50 mg
+34	CDR (10 tab effv)
+35	Cefixim 100 mg
+36	Cefixim 200 mg
+37	Cefixime Syrup
+38	Celebrex 100 mg
+39	Cendo Lyter 15 mL
+40	Cendo Xitrol Mini dose
+41	Cendo Xitrol salep mata
+42	Cetirizin 10 mg FC tab
+43	Cetirizine Syr 60 mL
+44	Cinogenta krim
+45	Cinolon N 5 gr
+46	Cendo Cenfresh Minidose
+47	Clopidogrel 75 mg
+48	Cohistan Expetoran Sirup
+49	Cortidex tablet
+50	DaryaZinc syrup 60mL
+51	Dexamethasone Sodium Phosphate 5mg/ml Injeksi
+52	"Ozempic 1mg Single dose Prefilled Pen 3 mL"
+53	Dextamin syrup
+54	Diprosta krim
+55	Domperidon tablet
+56	Dramamine 50 mg
+57	Dtrivit 1000
+58	Unisia
+59	Co-Amoxiclav 625 mg
+60	Akilen Ear drop 5 mL
+61	Eprinoc
+62	Festaric 40 mg
+63	Faktu Supp
+64	Fenofibrate 300
+65	FG Troches
+66	Flamar Emulgel
+67	Flunarizine 5 mg
+68	Folamil Genio
+69	Fresh Care Smash (Double Inhaler+Roll On)
+70	Forumen Ear Drop
+71	"Gengigel Gingival Gel Sachet 1 mL 30s"
+72	Gentamisin salep kulit 0.1%
+73	Glimepiride 2 mg
+74	Glimepiride tablet 1 mg
+75	Glimepiride tablet 3 mg
+76	Guaifenesin tab
+77	Glumin XR 500
+78	Hi-D 5000 IU
+79	Cal-95
+80	Hidrocortisone 2,5%
+81	Hypofil 300
+82	Ibuprofen tablet 400 mg
+83	Imboost Force tab
+84	Inpepsa Syrup 100 mL
+85	Intunal Forte tablet
+86	Interlac Pro D Rasa Apel
+87	Ketokonazol 2% salep
+88	Recolfar 0,5
+89	L Bio
+90	Lansoprazol kapsul 30 mg
+91	Lipanthyl Penta 145
+92	Lodia
+93	Loratadin
+94	Maltofer Fol Chew
+95	Maxiliv
+96	Microlax Enema gel 5 mL
+97	Megabal
+98	Mersibion 5000
+99	Mersibion 5000 injeksi
+100	Metformin 500 mg
+101	Metilprednisolon tablet 4 mg
+102	Miconazol krim
+103	Microgynon LIBI
+104	Minyak kayu putih caplang
+105	Minyak Telon Plus Eucalyptus (My Baby)
+106	Mywell Vit C+ Zn
+107	NacL piggy bag 100 mL
+108	Nasonex Spray 60 spray
+109	Neuralgin RX (Analgetik+ Neurotropik)
+110	Nexium Mups 20 mgTab
+111	Noroid cream 80 mL
+112	Obat Batuk Herbal (Herbakof Syr 100 mL)
+113	Obat Pilek (Tremenza tab)
+114	Obeslim
+115	OBH Itrasal
+116	OBH Combi Anak Batuk Plus Flu Strawberry 60 ml
+117	Octedine 50 mL Spray
+118	Omeprazol kapsul 20 mg- OGB Dexa/OGB NuLab
+119	Ondansetron 4 mg
+120	"Ondansetron HCl Dihydrate injeksi 4 mg/2 ml"
+121	Osteor C cream
+122	Osteor Plus
+123	Otopain ear drop
+124	Ringer Laktat 500 mL
+125	"Cendo Gentamycin Ointment
+ 3.5 gr"
+126	Polysilane Syrup 100 mL
+127	Polysilane tab kunyah
+128	Pritacort Tab
+129	Protagenta MDS
+130	Prove D3 400 IU drop
+131	Ranitidin injeksi
+132	Rhinos SR
+133	Rohto Cool TM 7 mL
+134	Salbutamol 2 mg
+135	Sanadryl DMP Syrup 120 mL
+136	Sanmol Forte tablet
+137	Sanmol Tablet
+138	Seloxy AA
+139	Silex Syrup
+140	SP Troches (120)
+141	Stop x
+142	Celebrex
+143	Thrombophob gel 20 gr
+144	Urotractin Tablet
+145	Wellness Cal/Mag/Zinc
+146	Prove DK2 tablet
+147	Voltadex 50
+148	Vometa syrup
+149	Xepazym
+150	Zenirex
+151	Amoxsan Forte Dry Sirup
+152	"Clindamycin 300 mg-OGB
+ Dexa/OGB Novell"
+153	GIGI
+154	Aquabidest 1 L
+155	Perfectan Endo Galon
+156	Stefanol 500mL
+157	Wipes Cleanisept Reffil
+158	NaOcL 2,5% 500 mL
+159	Dettol handwash Refill 400 mL
+160	Clinpro white varnish 3M
+161	GIC Posterior
+162	Dental Oil Handpiece
+163	OCO
+164	Pasta Gigi Non-SLS
+165	Dentine Conditioner
+166	LABORATORIUM (REAGEN)
+167	"Cobas HDL/ HDL-Cholesterol Gen.4"
+168	"Cobas LDL/LDL-Cholesterol  Gen. 3"
+169	Cobas Trigliseride/Triglyceride
+170	Cobas Glukosa/GLUCOSE HK
+171	Cobas Ureum/Urea/BUN
+172	"Cobas Creatinin/ Creatinine Plus ver. 2"
